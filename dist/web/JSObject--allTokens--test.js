@@ -2816,6 +2816,29 @@ module.exports = {
           ]
         }
       },
+      "search-widget": {
+        "field-icon": {
+          "value": "#dbdddd",
+          "filePath": "processed/web/Blueprint_theme.Light.json",
+          "isSource": true,
+          "original": {
+            "value": "#dbdddd"
+          },
+          "name": "ds-advanced-color-search-widget-field-icon",
+          "attributes": {
+            "category": "advanced",
+            "type": "color",
+            "item": "search-widget",
+            "subitem": "field-icon"
+          },
+          "path": [
+            "advanced",
+            "color",
+            "search-widget",
+            "field-icon"
+          ]
+        }
+      },
       "shared": {
         "background": {
           "value": "#ffffff",

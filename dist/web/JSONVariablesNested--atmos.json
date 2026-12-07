@@ -164,6 +164,9 @@
         "selection-on-inverse": "#ffffff",
         "selection-on-inverse-hover": "#ffffffb2"
       },
+      "search-widget": {
+        "field-icon": "#c7d6e5"
+      },
       "shared": {
         "background": "#ffffff",
         "background-inverse": "#ffffff26",

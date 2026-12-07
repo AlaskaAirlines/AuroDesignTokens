@@ -2816,6 +2816,29 @@ module.exports = {
           ]
         }
       },
+      "search-widget": {
+        "field-icon": {
+          "value": "#c7d6e5",
+          "filePath": "processed/web/Atmos_theme.Light.json",
+          "isSource": true,
+          "original": {
+            "value": "#c7d6e5"
+          },
+          "name": "ds-advanced-color-search-widget-field-icon",
+          "attributes": {
+            "category": "advanced",
+            "type": "color",
+            "item": "search-widget",
+            "subitem": "field-icon"
+          },
+          "path": [
+            "advanced",
+            "color",
+            "search-widget",
+            "field-icon"
+          ]
+        }
+      },
       "shared": {
         "background": {
           "value": "#ffffff",

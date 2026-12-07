@@ -183,8 +183,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-default",
-            "ANDROID": "basicTokens.color.textAndIcon.standard",
-            "iOS": "basicTokens.color.textAndIcon.standard"
+            "ANDROID": "basicTokens.color.textIcon.standard",
+            "iOS": "basicTokens.color.textIcon.standard"
           }
         }
       }
@@ -202,8 +202,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-muted",
-            "ANDROID": "basicTokens.color.textAndIcon.muted",
-            "iOS": "basicTokens.color.textAndIcon.muted"
+            "ANDROID": "basicTokens.color.textIcon.muted",
+            "iOS": "basicTokens.color.textIcon.muted"
           }
         }
       }
@@ -221,8 +221,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-disabled",
-            "ANDROID": "basicTokens.color.textAndIcon.disabled",
-            "iOS": "basicTokens.color.textAndIcon.disabled"
+            "ANDROID": "basicTokens.color.textIcon.disabled",
+            "iOS": "basicTokens.color.textIcon.disabled"
           }
         }
       }
@@ -240,8 +240,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-accent1",
-            "ANDROID": "basicTokens.color.textAndIcon.accent1",
-            "iOS": "basicTokens.color.textAndIcon.accent1"
+            "ANDROID": "basicTokens.color.textIcon.accent1",
+            "iOS": "basicTokens.color.textIcon.accent1"
           }
         }
       }
@@ -293,8 +293,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-inverse",
-            "ANDROID": "basicTokens.color.textAndIcon.inverse",
-            "iOS": "basicTokens.color.textAndIcon.inverse"
+            "ANDROID": "basicTokens.color.textIcon.inverse",
+            "iOS": "basicTokens.color.textIcon.inverse"
           }
         }
       }
@@ -312,8 +312,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-inverse-muted",
-            "ANDROID": "basicTokens.color.textAndIcon.inverseMuted",
-            "iOS": "basicTokens.color.textAndIcon.inverseMuted"
+            "ANDROID": "basicTokens.color.textIcon.inverseMuted",
+            "iOS": "basicTokens.color.textIcon.inverseMuted"
           }
         }
       }
@@ -331,8 +331,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-disabled-inverse",
-            "ANDROID": "basicTokens.color.textAndIcon.inverseDisabled",
-            "iOS": "basicTokens.color.textAndIcon.inverseDisabled"
+            "ANDROID": "basicTokens.color.textIcon.inverseDisabled",
+            "iOS": "basicTokens.color.textIcon.inverseDisabled"
           }
         }
       }
@@ -956,8 +956,8 @@
             ],
             "codeSyntax": {
               "WEB": "--ds-basic-color-tier-program-oneworld-emerald",
-              "ANDROID": "basicTokens.color.tierProgram.oneWorld.emerald",
-              "iOS": "basicTokens.color.tierProgram.oneWorld.emerald"
+              "ANDROID": "basicTokens.color.tierProgram.oneworld.emerald",
+              "iOS": "basicTokens.color.tierProgram.oneworld.emerald"
             }
           }
         }
@@ -975,8 +975,8 @@
             ],
             "codeSyntax": {
               "WEB": "--ds-basic-color-tier-program-oneworld-sapphire",
-              "ANDROID": "basicTokens.color.tierProgram.oneWorld.sapphire",
-              "iOS": "basicTokens.color.tierProgram.oneWorld.sapphire"
+              "ANDROID": "basicTokens.color.tierProgram.oneworld.sapphire",
+              "iOS": "basicTokens.color.tierProgram.oneworld.sapphire"
             }
           }
         }
@@ -994,8 +994,8 @@
             ],
             "codeSyntax": {
               "WEB": "--ds-basic-color-tier-program-oneworld-ruby",
-              "ANDROID": "basicTokens.color.tierProgram.oneWorld.ruby",
-              "iOS": "basicTokens.color.tierProgram.oneWorld.ruby"
+              "ANDROID": "basicTokens.color.tierProgram.oneworld.ruby",
+              "iOS": "basicTokens.color.tierProgram.oneworld.ruby"
             }
           }
         }
@@ -4323,6 +4323,24 @@
           }
         }
       }
+    },
+    "search-widget": {
+      "field-icon": {
+        "$type": "color",
+        "$value": "#5de3f7",
+        "$description": "",
+        "$extensions": {
+          "com.figma": {
+            "hiddenFromPublishing": false,
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "codeSyntax": {
+              "WEB": "--ds-advanced-color-search-widget-field-icon"
+            }
+          }
+        }
+      }
     }
   },
   "uiTokens": {
@@ -4937,8 +4955,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.selected",
-              "iOS": "uiTokens.color.component.selected"
+              "ANDROID": "uiTokens.component.selected",
+              "iOS": "uiTokens.component.selected"
             }
           }
         }
@@ -4955,8 +4973,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.selectedMuted",
-              "iOS": "uiTokens.color.component.selectedMuted"
+              "ANDROID": "uiTokens.component.selectedMuted",
+              "iOS": "uiTokens.component.selectedMuted"
             }
           }
         }
@@ -4973,8 +4991,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.pressed",
-              "iOS": "uiTokens.color.component.pressed"
+              "ANDROID": "uiTokens.component.pressed",
+              "iOS": "uiTokens.component.pressed"
             }
           }
         }
@@ -4991,8 +5009,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.elevated",
-              "iOS": "uiTokens.color.component.elevated"
+              "ANDROID": "uiTokens.component.elevated",
+              "iOS": "uiTokens.component.elevated"
             }
           }
         }
@@ -5011,8 +5029,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.selected",
-              "iOS": "uiTokens.color.componentInverse.selected"
+              "ANDROID": "uiTokens.componentInverse.selected",
+              "iOS": "uiTokens.componentInverse.selected"
             }
           }
         }
@@ -5029,8 +5047,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.selectedMuted",
-              "iOS": "uiTokens.color.componentInverse.selectedMuted"
+              "ANDROID": "uiTokens.componentInverse.selectedMuted",
+              "iOS": "uiTokens.componentInverse.selectedMuted"
             }
           }
         }
@@ -5047,8 +5065,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.pressed",
-              "iOS": "uiTokens.color.componentInverse.pressed"
+              "ANDROID": "uiTokens.componentInverse.pressed",
+              "iOS": "uiTokens.componentInverse.pressed"
             }
           }
         }
@@ -5065,8 +5083,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.elevated",
-              "iOS": "uiTokens.color.componentInverse.elevated"
+              "ANDROID": "uiTokens.componentInverse.elevated",
+              "iOS": "uiTokens.componentInverse.elevated"
             }
           }
         }
@@ -5083,8 +5101,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.error",
-              "iOS": "uiTokens.color.componentInverse.error"
+              "ANDROID": "uiTokens.componentInverse.error",
+              "iOS": "uiTokens.componentInverse.error"
             }
           }
         }
@@ -5103,8 +5121,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.routeOrigin",
-              "iOS": "uiTokens.color.searchWidget.routeOrigin"
+              "ANDROID": "uiTokens.searchWidget.routeOrigin",
+              "iOS": "uiTokens.searchWidget.routeOrigin"
             }
           }
         }
@@ -5121,8 +5139,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.routeDestination",
-              "iOS": "uiTokens.color.searchWidget.routeDestination"
+              "ANDROID": "uiTokens.searchWidget.routeDestination",
+              "iOS": "uiTokens.searchWidget.routeDestination"
             }
           }
         }
@@ -5139,8 +5157,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.fieldIcon",
-              "iOS": "uiTokens.color.searchWidget.fieldIcon"
+              "ANDROID": "uiTokens.searchWidget.fieldIcon",
+              "iOS": "uiTokens.searchWidget.fieldIcon"
             }
           }
         }
@@ -5157,8 +5175,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.divider",
-              "iOS": "uiTokens.color.searchWidget.divider"
+              "ANDROID": "uiTokens.searchWidget.divider",
+              "iOS": "uiTokens.searchWidget.divider"
             }
           }
         }
@@ -5175,8 +5193,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.routeSwitcher",
-              "iOS": "uiTokens.color.searchWidget.routeSwitcher"
+              "ANDROID": "uiTokens.searchWidget.routeSwitcher",
+              "iOS": "uiTokens.searchWidget.routeSwitcher"
             }
           }
         }
