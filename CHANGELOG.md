@@ -1,5 +1,12 @@
 # Semantic Release Automated Changelog
 
+# [9.5.0](https://github.com/AlaskaAirlines/AuroDesignTokens/compare/v9.4.3...v9.5.0) (2026-12-07)
+
+
+### Features
+
+* update tokens from figma [#512](https://github.com/AlaskaAirlines/AuroDesignTokens/issues/512) ([8656cc6](https://github.com/AlaskaAirlines/AuroDesignTokens/commit/8656cc60e764c60f8e65563144241de0f34ce1bb))
+
 ## [9.4.3](https://github.com/AlaskaAirlines/AuroDesignTokens/compare/v9.4.2...v9.4.3) (2026-11-07)
 
 
