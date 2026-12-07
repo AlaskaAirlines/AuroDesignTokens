@@ -2816,6 +2816,29 @@ module.exports = {
           ]
         }
       },
+      "search-widget": {
+        "field-icon": {
+          "value": "#5de3f7",
+          "filePath": "processed/web/Alaska_theme.Light.json",
+          "isSource": true,
+          "original": {
+            "value": "#5de3f7"
+          },
+          "name": "ds-advanced-color-search-widget-field-icon",
+          "attributes": {
+            "category": "advanced",
+            "type": "color",
+            "item": "search-widget",
+            "subitem": "field-icon"
+          },
+          "path": [
+            "advanced",
+            "color",
+            "search-widget",
+            "field-icon"
+          ]
+        }
+      },
       "shared": {
         "background": {
           "value": "#ffffff",

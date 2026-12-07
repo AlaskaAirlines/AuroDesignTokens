@@ -219,8 +219,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-default",
-            "ANDROID": "basicTokens.color.textAndIcon.standard",
-            "iOS": "basicTokens.color.textAndIcon.standard"
+            "ANDROID": "basicTokens.color.textIcon.standard",
+            "iOS": "basicTokens.color.textIcon.standard"
           },
           "isOverride": false,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -241,8 +241,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-muted",
-            "ANDROID": "basicTokens.color.textAndIcon.muted",
-            "iOS": "basicTokens.color.textAndIcon.muted"
+            "ANDROID": "basicTokens.color.textIcon.muted",
+            "iOS": "basicTokens.color.textIcon.muted"
           },
           "isOverride": false,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -263,8 +263,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-disabled",
-            "ANDROID": "basicTokens.color.textAndIcon.disabled",
-            "iOS": "basicTokens.color.textAndIcon.disabled"
+            "ANDROID": "basicTokens.color.textIcon.disabled",
+            "iOS": "basicTokens.color.textIcon.disabled"
           },
           "isOverride": false,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -285,8 +285,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-accent1",
-            "ANDROID": "basicTokens.color.textAndIcon.accent1",
-            "iOS": "basicTokens.color.textAndIcon.accent1"
+            "ANDROID": "basicTokens.color.textIcon.accent1",
+            "iOS": "basicTokens.color.textIcon.accent1"
           },
           "isOverride": true,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -347,8 +347,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-inverse",
-            "ANDROID": "basicTokens.color.textAndIcon.inverse",
-            "iOS": "basicTokens.color.textAndIcon.inverse"
+            "ANDROID": "basicTokens.color.textIcon.inverse",
+            "iOS": "basicTokens.color.textIcon.inverse"
           },
           "isOverride": false,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -369,8 +369,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-inverse-muted",
-            "ANDROID": "basicTokens.color.textAndIcon.inverseMuted",
-            "iOS": "basicTokens.color.textAndIcon.inverseMuted"
+            "ANDROID": "basicTokens.color.textIcon.inverseMuted",
+            "iOS": "basicTokens.color.textIcon.inverseMuted"
           },
           "isOverride": false,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -391,8 +391,8 @@
           ],
           "codeSyntax": {
             "WEB": "--ds-basic-color-texticon-disabled-inverse",
-            "ANDROID": "basicTokens.color.textAndIcon.inverseDisabled",
-            "iOS": "basicTokens.color.textAndIcon.inverseDisabled"
+            "ANDROID": "basicTokens.color.textIcon.inverseDisabled",
+            "iOS": "basicTokens.color.textIcon.inverseDisabled"
           },
           "isOverride": false,
           "parentCollectionId": "VariableCollectionId:744:38331",
@@ -1112,8 +1112,8 @@
             ],
             "codeSyntax": {
               "WEB": "--ds-basic-color-tier-program-oneworld-emerald",
-              "ANDROID": "basicTokens.color.tierProgram.oneWorld.emerald",
-              "iOS": "basicTokens.color.tierProgram.oneWorld.emerald"
+              "ANDROID": "basicTokens.color.tierProgram.oneworld.emerald",
+              "iOS": "basicTokens.color.tierProgram.oneworld.emerald"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -1134,8 +1134,8 @@
             ],
             "codeSyntax": {
               "WEB": "--ds-basic-color-tier-program-oneworld-sapphire",
-              "ANDROID": "basicTokens.color.tierProgram.oneWorld.sapphire",
-              "iOS": "basicTokens.color.tierProgram.oneWorld.sapphire"
+              "ANDROID": "basicTokens.color.tierProgram.oneworld.sapphire",
+              "iOS": "basicTokens.color.tierProgram.oneworld.sapphire"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -1156,8 +1156,8 @@
             ],
             "codeSyntax": {
               "WEB": "--ds-basic-color-tier-program-oneworld-ruby",
-              "ANDROID": "basicTokens.color.tierProgram.oneWorld.ruby",
-              "iOS": "basicTokens.color.tierProgram.oneWorld.ruby"
+              "ANDROID": "basicTokens.color.tierProgram.oneworld.ruby",
+              "iOS": "basicTokens.color.tierProgram.oneworld.ruby"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5082,6 +5082,27 @@
           }
         }
       }
+    },
+    "search-widget": {
+      "field-icon": {
+        "$type": "color",
+        "$value": "#ebf7ff",
+        "$description": "",
+        "$extensions": {
+          "com.figma": {
+            "hiddenFromPublishing": false,
+            "scopes": [
+              "ALL_SCOPES"
+            ],
+            "codeSyntax": {
+              "WEB": "--ds-advanced-color-search-widget-field-icon"
+            },
+            "isOverride": false,
+            "parentCollectionId": "VariableCollectionId:744:38331",
+            "extensionCollectionId": "VariableCollectionId:13305:15584"
+          }
+        }
+      }
     }
   },
   "uiTokens": {
@@ -5792,8 +5813,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.selected",
-              "iOS": "uiTokens.color.component.selected"
+              "ANDROID": "uiTokens.component.selected",
+              "iOS": "uiTokens.component.selected"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5813,8 +5834,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.selectedMuted",
-              "iOS": "uiTokens.color.component.selectedMuted"
+              "ANDROID": "uiTokens.component.selectedMuted",
+              "iOS": "uiTokens.component.selectedMuted"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5834,8 +5855,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.pressed",
-              "iOS": "uiTokens.color.component.pressed"
+              "ANDROID": "uiTokens.component.pressed",
+              "iOS": "uiTokens.component.pressed"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5855,8 +5876,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.component.elevated",
-              "iOS": "uiTokens.color.component.elevated"
+              "ANDROID": "uiTokens.component.elevated",
+              "iOS": "uiTokens.component.elevated"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5878,8 +5899,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.selected",
-              "iOS": "uiTokens.color.componentInverse.selected"
+              "ANDROID": "uiTokens.componentInverse.selected",
+              "iOS": "uiTokens.componentInverse.selected"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5899,8 +5920,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.selectedMuted",
-              "iOS": "uiTokens.color.componentInverse.selectedMuted"
+              "ANDROID": "uiTokens.componentInverse.selectedMuted",
+              "iOS": "uiTokens.componentInverse.selectedMuted"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5920,8 +5941,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.pressed",
-              "iOS": "uiTokens.color.componentInverse.pressed"
+              "ANDROID": "uiTokens.componentInverse.pressed",
+              "iOS": "uiTokens.componentInverse.pressed"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5941,8 +5962,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.elevated",
-              "iOS": "uiTokens.color.componentInverse.elevated"
+              "ANDROID": "uiTokens.componentInverse.elevated",
+              "iOS": "uiTokens.componentInverse.elevated"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5962,8 +5983,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.componentInverse.error",
-              "iOS": "uiTokens.color.componentInverse.error"
+              "ANDROID": "uiTokens.componentInverse.error",
+              "iOS": "uiTokens.componentInverse.error"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -5985,8 +6006,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.routeOrigin",
-              "iOS": "uiTokens.color.searchWidget.routeOrigin"
+              "ANDROID": "uiTokens.searchWidget.routeOrigin",
+              "iOS": "uiTokens.searchWidget.routeOrigin"
             },
             "isOverride": true,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -6006,8 +6027,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.routeDestination",
-              "iOS": "uiTokens.color.searchWidget.routeDestination"
+              "ANDROID": "uiTokens.searchWidget.routeDestination",
+              "iOS": "uiTokens.searchWidget.routeDestination"
             },
             "isOverride": true,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -6027,8 +6048,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.fieldIcon",
-              "iOS": "uiTokens.color.searchWidget.fieldIcon"
+              "ANDROID": "uiTokens.searchWidget.fieldIcon",
+              "iOS": "uiTokens.searchWidget.fieldIcon"
             },
             "isOverride": true,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -6048,8 +6069,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.divider",
-              "iOS": "uiTokens.color.searchWidget.divider"
+              "ANDROID": "uiTokens.searchWidget.divider",
+              "iOS": "uiTokens.searchWidget.divider"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",
@@ -6069,8 +6090,8 @@
             ],
             "codeSyntax": {
               "WEB": "* App only token *",
-              "ANDROID": "uiTokens.color.searchWidget.routeSwitcher",
-              "iOS": "uiTokens.color.searchWidget.routeSwitcher"
+              "ANDROID": "uiTokens.searchWidget.routeSwitcher",
+              "iOS": "uiTokens.searchWidget.routeSwitcher"
             },
             "isOverride": false,
             "parentCollectionId": "VariableCollectionId:744:38331",

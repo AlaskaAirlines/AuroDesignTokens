@@ -2816,6 +2816,29 @@ module.exports = {
           ]
         }
       },
+      "search-widget": {
+        "field-icon": {
+          "value": "#d4abea",
+          "filePath": "processed/web/Hawaiian_theme.Light.json",
+          "isSource": true,
+          "original": {
+            "value": "#d4abea"
+          },
+          "name": "ds-advanced-color-search-widget-field-icon",
+          "attributes": {
+            "category": "advanced",
+            "type": "color",
+            "item": "search-widget",
+            "subitem": "field-icon"
+          },
+          "path": [
+            "advanced",
+            "color",
+            "search-widget",
+            "field-icon"
+          ]
+        }
+      },
       "shared": {
         "background": {
           "value": "#ffffff",
